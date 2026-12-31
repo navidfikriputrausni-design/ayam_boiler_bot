@@ -1,0 +1,10 @@
+{
+  "kapasitas_awal": 14000,
+  "sisa_populasi": 14000,
+  "kematian": [],
+  "kesehatan": [],
+  "pakan": [],
+  "insiden_darurat": [],
+  "penjarangan": [],
+  "panen": []
+}
